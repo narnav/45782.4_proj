@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: ./backend
+    container_name: supermarket-backend
+    env_file:
+      - .env
+    ports:
+      - "5000:5000"
+
+  frontend:
+    build: ./frontend/supermarket
+    container_name: supermarket-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+  stripe-listener:
+    image: stripe/stripe-cli
+    container_name: stripe-listener
+    command: >
+       listen --api-key ${STRIPE_API_KEY} --forward-to http://backend:5000/webhooks/stripe
+    env_file:
+      - .env
+    depends_on:
+      - backend
