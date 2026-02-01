@@ -1,0 +1,63 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: supermarket
+      POSTGRES_USER: supermarket
+      POSTGRES_PASSWORD: supermarket
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U supermarket -d supermarket" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  pgadmin:
+    image: dpage/pgadmin4:8
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - postgres
+
+  server:
+    build:
+      context: ./server
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: supermarket
+      DB_USER: supermarket
+      DB_PASSWORD: supermarket
+      JWT_SECRET: change_me
+      JWT_EXPIRES: 86400
+      FRONTEND_URL: http://localhost
+      FRONTEND_URLS: http://localhost,http://localhost:80,http://localhost:5173
+      INIT_DB: "true"
+      FORCE_SEED: "false"
+    ports:
+      - "3036:3036"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  client:
+    build:
+      context: ./client
+      args:
+        VITE_API_URL: http://localhost:3036
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+
+volumes:
+  postgres_data:
+  pgadmin_data:

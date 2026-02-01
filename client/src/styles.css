@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap");
+
+:root {
+  --ink: #1c1b1a;
+  --paper: #f6f2ea;
+  --accent: #e4572e;
+  --accent-soft: #f6c7b7;
+  --shadow: rgba(28, 27, 26, 0.08);
+}
+
+body {
+  background: radial-gradient(circle at top, #fff7eb 0%, #f2e7d6 35%, #efe7db 100%);
+  color: var(--ink);
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: "Fraunces", "Georgia", serif;
+}
+
+.navbar {
+  backdrop-filter: blur(12px);
+}
+
+.btn-dark {
+  background-color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn-outline-dark {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:focus {
+  background-color: var(--ink);
+  color: #fff;
+}
+
+.card,
+.list-group-item,
+.badge {
+  border-radius: 16px !important;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.detail-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px var(--shadow);
+}
+
+.list-group-item {
+  border: none;
+  box-shadow: 0 8px 20px var(--shadow);
+  margin-bottom: 12px;
+}
+
+.card {
+  box-shadow: 0 12px 24px var(--shadow);
+}
+
+.badge.text-bg-dark {
+  background: var(--ink) !important;
+}
+
+.toastify {
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+}
