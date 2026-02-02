@@ -1,0 +1,1248 @@
+2026-01-22 13:49:28,236 INFO root Starting QuicKart backend
+2026-01-22 13:49:30,475 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-01-22 13:49:30,476 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-22 13:59:52,316 INFO root 127.0.0.1 GET /favicon.ico
+2026-01-22 13:59:52,318 INFO root Response 404 for GET /favicon.ico
+2026-01-22 13:59:52,320 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 13:59:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 13:59:54,563 INFO root 127.0.0.1 GET /products
+2026-01-22 13:59:54,563 INFO root 127.0.0.1 GET /categories
+2026-01-22 13:59:54,584 INFO root Response 200 for GET /categories
+2026-01-22 13:59:54,586 INFO root Response 200 for GET /products
+2026-01-22 13:59:54,588 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 13:59:54] "GET /categories HTTP/1.1" 200 -
+2026-01-22 13:59:54,591 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 13:59:54] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-22 13:59:55,452 INFO root 127.0.0.1 GET /products
+2026-01-22 13:59:55,464 INFO root Response 200 for GET /products
+2026-01-22 13:59:55,465 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 13:59:55] "GET /products HTTP/1.1" 200 -
+2026-01-22 13:59:55,793 INFO root 127.0.0.1 GET /favicon.ico
+2026-01-22 13:59:55,796 INFO root Response 404 for GET /favicon.ico
+2026-01-22 13:59:55,798 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 13:59:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 14:00:02,192 INFO root 127.0.0.1 GET /categories
+2026-01-22 14:00:02,196 INFO root Response 200 for GET /categories
+2026-01-22 14:00:02,197 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 14:00:02] "GET /categories HTTP/1.1" 200 -
+2026-01-22 14:00:02,519 INFO root 127.0.0.1 GET /products
+2026-01-22 14:00:02,526 INFO root Response 200 for GET /products
+2026-01-22 14:00:02,530 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 14:00:02] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-22 14:11:57,168 INFO root 127.0.0.1 GET /products
+2026-01-22 14:11:57,190 INFO root Response 200 for GET /products
+2026-01-22 14:11:57,193 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 14:11:57] "GET /products HTTP/1.1" 200 -
+2026-01-22 14:11:59,509 INFO root 127.0.0.1 GET /products
+2026-01-22 14:11:59,510 INFO root 127.0.0.1 GET /categories
+2026-01-22 14:11:59,516 INFO root Response 200 for GET /categories
+2026-01-22 14:11:59,518 INFO root Response 200 for GET /products
+2026-01-22 14:11:59,519 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 14:11:59] "GET /categories HTTP/1.1" 200 -
+2026-01-22 14:11:59,520 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 14:11:59] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-22 15:10:23,171 INFO root Starting QuicKart backend
+2026-01-22 15:10:23,718 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.0.2:5000
+2026-01-22 15:10:23,725 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-22 15:21:46,965 INFO root Starting QuicKart backend
+2026-01-22 15:21:47,327 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.0.2:5000
+2026-01-22 15:21:47,338 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-22 17:26:03,858 INFO root Starting QuicKart backend
+2026-01-22 17:26:05,226 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-01-22 17:26:05,228 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-22 17:26:30,186 INFO root Starting QuicKart backend
+2026-01-22 17:26:31,121 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-01-22 17:26:31,123 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-22 17:26:44,429 INFO root 127.0.0.1 GET /products
+2026-01-22 17:26:44,512 INFO root Response 200 for GET /products
+2026-01-22 17:26:44,519 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 17:26:44] "GET /products HTTP/1.1" 200 -
+2026-01-22 17:26:44,687 INFO root 127.0.0.1 GET /favicon.ico
+2026-01-22 17:26:44,704 INFO root Response 404 for GET /favicon.ico
+2026-01-22 17:26:44,706 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 17:26:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-22 17:26:49,653 INFO root 127.0.0.1 GET /categories
+2026-01-22 17:26:49,655 INFO root 127.0.0.1 GET /products
+2026-01-22 17:26:49,663 INFO root Response 200 for GET /categories
+2026-01-22 17:26:49,677 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 17:26:49] "GET /categories HTTP/1.1" 200 -
+2026-01-22 17:26:49,682 INFO root Response 200 for GET /products
+2026-01-22 17:26:49,690 INFO werkzeug 127.0.0.1 - - [22/Jan/2026 17:26:49] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-25 01:31:41,444 INFO root Starting QuicKart backend
+2026-01-25 01:31:42,994 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-01-25 01:31:42,996 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-25 01:32:03,438 INFO root 127.0.0.1 GET /
+2026-01-25 01:32:03,442 INFO root Response 404 for GET /
+2026-01-25 01:32:03,445 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:32:03] "[33mGET / HTTP/1.1[0m" 404 -
+2026-01-25 01:32:03,642 INFO root 127.0.0.1 GET /favicon.ico
+2026-01-25 01:32:03,644 INFO root Response 404 for GET /favicon.ico
+2026-01-25 01:32:03,646 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:32:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-25 01:32:06,320 INFO root 127.0.0.1 GET /register
+2026-01-25 01:32:06,322 INFO root Response 405 for GET /register
+2026-01-25 01:32:06,324 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:32:06] "[31m[1mGET /register HTTP/1.1[0m" 405 -
+2026-01-25 01:32:11,141 INFO root 127.0.0.1 GET /users
+2026-01-25 01:32:11,143 INFO root Response 401 for GET /users
+2026-01-25 01:32:11,145 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:32:11] "[31m[1mGET /users HTTP/1.1[0m" 401 -
+2026-01-25 01:32:20,596 INFO root 127.0.0.1 GET /categories
+2026-01-25 01:32:20,598 INFO root 127.0.0.1 GET /products
+2026-01-25 01:32:20,604 INFO root Response 200 for GET /categories
+2026-01-25 01:32:20,610 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:32:20] "GET /categories HTTP/1.1" 200 -
+2026-01-25 01:32:20,620 INFO root Response 200 for GET /products
+2026-01-25 01:32:20,624 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:32:20] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-25 01:38:31,201 INFO root 127.0.0.1 OPTIONS /register
+2026-01-25 01:38:31,205 INFO root Response 200 for OPTIONS /register
+2026-01-25 01:38:31,210 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:38:31] "OPTIONS /register HTTP/1.1" 200 -
+2026-01-25 01:38:31,467 INFO root 127.0.0.1 POST /register
+2026-01-25 01:38:31,470 ERROR app Exception on /register [POST]
+Traceback (most recent call last):
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\routes\auth.py", line 27, in register
+    limiter.limit("10 per hour")(lambda: None)() # enforce per-call rate
+    ^^^^^^^^^^^^^
+AttributeError: 'set' object has no attribute 'limit'
+2026-01-25 01:38:31,653 INFO root Response 500 for POST /register
+2026-01-25 01:38:31,664 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:38:31] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-01-25 01:38:56,693 INFO root 127.0.0.1 OPTIONS /register
+2026-01-25 01:38:56,694 INFO root Response 200 for OPTIONS /register
+2026-01-25 01:38:56,697 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:38:56] "OPTIONS /register HTTP/1.1" 200 -
+2026-01-25 01:38:57,014 INFO root 127.0.0.1 POST /register
+2026-01-25 01:38:57,017 ERROR app Exception on /register [POST]
+Traceback (most recent call last):
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\routes\auth.py", line 27, in register
+    limiter.limit("10 per hour")(lambda: None)() # enforce per-call rate
+    ^^^^^^^^^^^^^
+AttributeError: 'set' object has no attribute 'limit'
+2026-01-25 01:38:57,024 INFO root Response 500 for POST /register
+2026-01-25 01:38:57,027 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:38:57] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-01-25 01:40:16,659 INFO root 127.0.0.1 POST /register
+2026-01-25 01:40:16,661 ERROR app Exception on /register [POST]
+Traceback (most recent call last):
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 1455, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 869, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 867, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\venv\Lib\site-packages\flask\app.py", line 852, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cgi\Desktop\Repo_new\PROJECT 3-1\backend\routes\auth.py", line 27, in register
+    limiter.limit("10 per hour")(lambda: None)() # enforce per-call rate
+    ^^^^^^^^^^^^^
+AttributeError: 'set' object has no attribute 'limit'
+2026-01-25 01:40:16,667 INFO root Response 500 for POST /register
+2026-01-25 01:40:16,669 INFO werkzeug 127.0.0.1 - - [25/Jan/2026 01:40:16] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-01-26 02:26:33,346 INFO root Starting QuicKart backend
+2026-01-26 02:26:34,678 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-01-26 02:26:34,679 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-26 02:26:38,721 INFO root 127.0.0.1 GET /users
+2026-01-26 02:26:38,723 INFO root Response 401 for GET /users
+2026-01-26 02:26:38,724 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:38] "[31m[1mGET /users HTTP/1.1[0m" 401 -
+2026-01-26 02:26:39,552 INFO root 127.0.0.1 GET /users
+2026-01-26 02:26:39,553 INFO root Response 401 for GET /users
+2026-01-26 02:26:39,554 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:39] "[31m[1mGET /users HTTP/1.1[0m" 401 -
+2026-01-26 02:26:50,476 INFO root 127.0.0.1 OPTIONS /login
+2026-01-26 02:26:50,478 INFO root Response 200 for OPTIONS /login
+2026-01-26 02:26:50,482 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:50] "OPTIONS /login HTTP/1.1" 200 -
+2026-01-26 02:26:50,742 INFO root 127.0.0.1 POST /login
+2026-01-26 02:26:51,057 INFO root Response 200 for POST /login
+2026-01-26 02:26:51,060 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:51] "POST /login HTTP/1.1" 200 -
+2026-01-26 02:26:51,150 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-26 02:26:51,157 INFO root Response 200 for OPTIONS /categories
+2026-01-26 02:26:51,159 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:51] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-26 02:26:51,437 INFO root 127.0.0.1 OPTIONS /products
+2026-01-26 02:26:51,438 INFO root Response 200 for OPTIONS /products
+2026-01-26 02:26:51,439 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:51] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-26 02:26:51,472 INFO root 127.0.0.1 GET /categories
+2026-01-26 02:26:51,475 INFO root Response 200 for GET /categories
+2026-01-26 02:26:51,476 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:51] "GET /categories HTTP/1.1" 200 -
+2026-01-26 02:26:51,750 INFO root 127.0.0.1 GET /products
+2026-01-26 02:26:51,755 INFO root Response 200 for GET /products
+2026-01-26 02:26:51,756 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:51] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-26 02:26:59,525 INFO root 127.0.0.1 OPTIONS /cart
+2026-01-26 02:26:59,527 INFO root Response 200 for OPTIONS /cart
+2026-01-26 02:26:59,535 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:59] "OPTIONS /cart HTTP/1.1" 200 -
+2026-01-26 02:26:59,771 INFO root 127.0.0.1 GET /cart
+2026-01-26 02:26:59,779 INFO root Response 200 for GET /cart
+2026-01-26 02:26:59,781 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:26:59] "GET /cart HTTP/1.1" 200 -
+2026-01-26 02:27:00,353 INFO root 127.0.0.1 OPTIONS /orders
+2026-01-26 02:27:00,354 INFO root Response 200 for OPTIONS /orders
+2026-01-26 02:27:00,355 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:00] "OPTIONS /orders HTTP/1.1" 200 -
+2026-01-26 02:27:00,671 INFO root 127.0.0.1 GET /orders
+2026-01-26 02:27:00,680 INFO root Response 200 for GET /orders
+2026-01-26 02:27:00,683 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:00] "GET /orders HTTP/1.1" 200 -
+2026-01-26 02:27:42,580 INFO root 127.0.0.1 OPTIONS /orders
+2026-01-26 02:27:42,581 INFO root Response 200 for OPTIONS /orders
+2026-01-26 02:27:42,585 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:42] "OPTIONS /orders HTTP/1.1" 200 -
+2026-01-26 02:27:42,905 INFO root 127.0.0.1 GET /orders
+2026-01-26 02:27:42,907 INFO root Response 200 for GET /orders
+2026-01-26 02:27:42,908 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:42] "GET /orders HTTP/1.1" 200 -
+2026-01-26 02:27:47,275 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-26 02:27:47,276 INFO root Response 200 for OPTIONS /categories
+2026-01-26 02:27:47,278 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:47] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-26 02:27:47,584 INFO root 127.0.0.1 OPTIONS /products
+2026-01-26 02:27:47,586 INFO root Response 200 for OPTIONS /products
+2026-01-26 02:27:47,591 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:47] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-26 02:27:47,604 INFO root 127.0.0.1 GET /categories
+2026-01-26 02:27:47,609 INFO root Response 200 for GET /categories
+2026-01-26 02:27:47,614 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:47] "GET /categories HTTP/1.1" 200 -
+2026-01-26 02:27:47,913 INFO root 127.0.0.1 GET /products
+2026-01-26 02:27:47,916 INFO root Response 200 for GET /products
+2026-01-26 02:27:47,916 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:47] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-26 02:27:49,460 INFO root 127.0.0.1 OPTIONS /cart/items
+2026-01-26 02:27:49,462 INFO root Response 200 for OPTIONS /cart/items
+2026-01-26 02:27:49,466 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:49] "OPTIONS /cart/items HTTP/1.1" 200 -
+2026-01-26 02:27:49,728 INFO root 127.0.0.1 POST /cart/items
+2026-01-26 02:27:49,759 INFO root Response 201 for POST /cart/items
+2026-01-26 02:27:49,762 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:49] "[35m[1mPOST /cart/items HTTP/1.1[0m" 201 -
+2026-01-26 02:27:49,785 INFO root 127.0.0.1 OPTIONS /cart
+2026-01-26 02:27:49,786 INFO root Response 200 for OPTIONS /cart
+2026-01-26 02:27:49,787 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:49] "OPTIONS /cart HTTP/1.1" 200 -
+2026-01-26 02:27:50,084 INFO root 127.0.0.1 GET /cart
+2026-01-26 02:27:50,091 INFO root Response 200 for GET /cart
+2026-01-26 02:27:50,093 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:50] "GET /cart HTTP/1.1" 200 -
+2026-01-26 02:27:50,925 INFO root 127.0.0.1 GET /cart
+2026-01-26 02:27:50,930 INFO root Response 200 for GET /cart
+2026-01-26 02:27:50,930 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:27:50] "GET /cart HTTP/1.1" 200 -
+2026-01-26 02:28:52,588 INFO root 127.0.0.1 OPTIONS /cart
+2026-01-26 02:28:52,590 INFO root Response 200 for OPTIONS /cart
+2026-01-26 02:28:52,591 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:52] "OPTIONS /cart HTTP/1.1" 200 -
+2026-01-26 02:28:52,836 INFO root 127.0.0.1 GET /cart
+2026-01-26 02:28:52,840 INFO root Response 200 for GET /cart
+2026-01-26 02:28:52,841 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:52] "GET /cart HTTP/1.1" 200 -
+2026-01-26 02:28:55,533 INFO root 127.0.0.1 GET /cart
+2026-01-26 02:28:55,539 INFO root Response 200 for GET /cart
+2026-01-26 02:28:55,540 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:55] "GET /cart HTTP/1.1" 200 -
+2026-01-26 02:28:57,441 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-26 02:28:57,441 INFO root 127.0.0.1 OPTIONS /products
+2026-01-26 02:28:57,441 INFO root Response 200 for OPTIONS /categories
+2026-01-26 02:28:57,443 INFO root Response 200 for OPTIONS /products
+2026-01-26 02:28:57,443 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:57] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-26 02:28:57,444 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:57] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-26 02:28:57,710 INFO root 127.0.0.1 GET /categories
+2026-01-26 02:28:57,715 INFO root Response 200 for GET /categories
+2026-01-26 02:28:57,717 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:57] "GET /categories HTTP/1.1" 200 -
+2026-01-26 02:28:57,759 INFO root 127.0.0.1 GET /products
+2026-01-26 02:28:57,769 INFO root Response 200 for GET /products
+2026-01-26 02:28:57,772 INFO werkzeug 127.0.0.1 - - [26/Jan/2026 02:28:57] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 20:55:18,117 INFO root Starting QuicKart backend
+2026-01-31 20:55:18,576 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-01-31 20:55:18,578 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-01-31 20:56:45,871 INFO root 127.0.0.1 GET /
+2026-01-31 20:56:45,876 INFO root Response 404 for GET /
+2026-01-31 20:56:45,880 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:45] "[33mGET / HTTP/1.1[0m" 404 -
+2026-01-31 20:56:46,025 INFO root 127.0.0.1 GET /favicon.ico
+2026-01-31 20:56:46,026 INFO root Response 404 for GET /favicon.ico
+2026-01-31 20:56:46,027 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-31 20:56:48,617 INFO root 127.0.0.1 GET /products
+2026-01-31 20:56:48,628 INFO root Response 200 for GET /products
+2026-01-31 20:56:48,630 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:48] "GET /products HTTP/1.1" 200 -
+2026-01-31 20:56:58,912 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 20:56:58,915 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 20:56:58,915 INFO root Response 200 for OPTIONS /categories
+2026-01-31 20:56:58,916 INFO root Response 200 for OPTIONS /products
+2026-01-31 20:56:58,918 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:58] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 20:56:58,920 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:58] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 20:56:59,183 INFO root 127.0.0.1 GET /products
+2026-01-31 20:56:59,205 INFO root Response 200 for GET /products
+2026-01-31 20:56:59,208 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:59] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 20:56:59,244 INFO root 127.0.0.1 GET /categories
+2026-01-31 20:56:59,249 INFO root Response 200 for GET /categories
+2026-01-31 20:56:59,251 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 20:56:59] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:02:31,055 INFO root 127.0.0.1 GET /products
+2026-01-31 21:02:31,056 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:02:31,082 INFO root Response 200 for GET /categories
+2026-01-31 21:02:31,085 INFO root Response 200 for GET /products
+2026-01-31 21:02:31,088 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:31] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:02:31,092 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:31] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:02:39,621 INFO root 127.0.0.1 OPTIONS /login
+2026-01-31 21:02:39,622 INFO root Response 200 for OPTIONS /login
+2026-01-31 21:02:39,624 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:39] "OPTIONS /login HTTP/1.1" 200 -
+2026-01-31 21:02:39,933 INFO root 127.0.0.1 POST /login
+2026-01-31 21:02:41,500 INFO root Response 401 for POST /login
+2026-01-31 21:02:41,503 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:41] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-01-31 21:02:47,988 INFO root 127.0.0.1 OPTIONS /login
+2026-01-31 21:02:47,989 INFO root Response 200 for OPTIONS /login
+2026-01-31 21:02:47,995 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:47] "OPTIONS /login HTTP/1.1" 200 -
+2026-01-31 21:02:48,304 INFO root 127.0.0.1 POST /login
+2026-01-31 21:02:48,314 INFO root Response 401 for POST /login
+2026-01-31 21:02:48,317 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-01-31 21:02:53,272 INFO root 127.0.0.1 OPTIONS /login
+2026-01-31 21:02:53,274 INFO root Response 200 for OPTIONS /login
+2026-01-31 21:02:53,281 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:53] "OPTIONS /login HTTP/1.1" 200 -
+2026-01-31 21:02:53,601 INFO root 127.0.0.1 POST /login
+2026-01-31 21:02:53,611 INFO root Response 401 for POST /login
+2026-01-31 21:02:53,614 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:53] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-01-31 21:02:58,745 INFO root 127.0.0.1 GET /users
+2026-01-31 21:02:58,749 INFO root Response 401 for GET /users
+2026-01-31 21:02:58,752 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:02:58] "[31m[1mGET /users HTTP/1.1[0m" 401 -
+2026-01-31 21:04:44,273 INFO root 127.0.0.1 OPTIONS /login
+2026-01-31 21:04:44,275 INFO root Response 200 for OPTIONS /login
+2026-01-31 21:04:44,280 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:04:44] "OPTIONS /login HTTP/1.1" 200 -
+2026-01-31 21:04:44,540 INFO root 127.0.0.1 POST /login
+2026-01-31 21:04:45,618 INFO root Response 200 for POST /login
+2026-01-31 21:04:45,621 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:04:45] "POST /login HTTP/1.1" 200 -
+2026-01-31 21:04:45,697 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:04:45,698 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:04:45,700 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:04:45] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:04:46,018 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:04:46,023 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:04:46,025 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:04:46,033 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:04:46] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:04:46,035 INFO root Response 200 for GET /categories
+2026-01-31 21:04:46,041 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:04:46] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:04:46,355 INFO root 127.0.0.1 GET /products
+2026-01-31 21:04:46,359 INFO root Response 200 for GET /products
+2026-01-31 21:04:46,361 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:04:46] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:05:54,800 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:05:54,817 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:05:54,819 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:05:54,821 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:05:54,823 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:05:54] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:05:54,824 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:05:54] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:05:54,968 INFO root 127.0.0.1 GET /products
+2026-01-31 21:05:54,985 INFO root Response 200 for GET /products
+2026-01-31 21:05:54,989 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:05:54] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:05:55,156 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:05:55,159 INFO root Response 200 for GET /categories
+2026-01-31 21:05:55,161 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:05:55] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:06:38,887 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:06:38,890 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:06:38,894 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:38] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:06:39,216 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:06:39,216 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:06:39,217 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:06:39,222 INFO root Response 200 for GET /categories
+2026-01-31 21:06:39,224 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:39] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:39,225 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:39] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:06:39,575 INFO root 127.0.0.1 GET /products
+2026-01-31 21:06:39,595 INFO root Response 200 for GET /products
+2026-01-31 21:06:39,606 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:39] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:45,113 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:06:45,121 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:06:45,121 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:06:45,146 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:45] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:06:45,139 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:06:45,168 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:45] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:45,326 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:06:45,330 INFO root Response 200 for GET /categories
+2026-01-31 21:06:45,333 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:45] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:06:45,492 INFO root 127.0.0.1 GET /products
+2026-01-31 21:06:45,513 INFO root Response 200 for GET /products
+2026-01-31 21:06:45,515 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:45] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:46,886 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:06:46,889 INFO root Response 200 for GET /categories
+2026-01-31 21:06:46,891 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:46] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:06:47,198 INFO root 127.0.0.1 GET /products
+2026-01-31 21:06:47,209 INFO root Response 200 for GET /products
+2026-01-31 21:06:47,213 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:47] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:49,155 INFO root 127.0.0.1 GET /products
+2026-01-31 21:06:49,156 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:06:49,167 INFO root Response 200 for GET /categories
+2026-01-31 21:06:49,169 INFO root Response 200 for GET /products
+2026-01-31 21:06:49,170 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:49] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:06:49,172 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:49] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:56,405 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:06:56,407 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:06:56,409 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:56] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:06:56,708 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:06:56,710 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:06:56,713 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:56] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:06:56,722 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:06:56,729 INFO root Response 200 for GET /categories
+2026-01-31 21:06:56,732 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:56] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:06:57,027 INFO root 127.0.0.1 GET /products
+2026-01-31 21:06:57,033 INFO root Response 200 for GET /products
+2026-01-31 21:06:57,035 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:06:57] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:07:00,160 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:07:00,163 INFO root 127.0.0.1 GET /products
+2026-01-31 21:07:00,165 INFO root Response 200 for GET /categories
+2026-01-31 21:07:00,168 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:07:00] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:07:00,176 INFO root Response 200 for GET /products
+2026-01-31 21:07:00,179 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:07:00] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:38:24,394 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:38:24,397 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:38:24,399 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:38:24,401 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:38:24,405 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:38:24] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:38:24,408 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:38:24] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:38:24,731 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:38:24,737 INFO root Response 200 for GET /categories
+2026-01-31 21:38:24,766 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:38:24] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:38:24,782 INFO root 127.0.0.1 GET /products
+2026-01-31 21:38:24,796 INFO root Response 200 for GET /products
+2026-01-31 21:38:24,802 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:38:24] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:47:21,016 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:47:21,016 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:47:21,017 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:47:21,019 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:47:21,020 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:21] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:47:21,021 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:21] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:47:21,270 INFO root 127.0.0.1 GET /products
+2026-01-31 21:47:21,277 INFO root Response 200 for GET /products
+2026-01-31 21:47:21,278 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:21] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:47:21,349 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:47:21,351 INFO root Response 200 for GET /categories
+2026-01-31 21:47:21,352 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:21] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:47:52,679 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:47:52,696 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:47:52,699 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:52] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:47:52,907 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:47:52,908 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:47:52,910 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:52] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:47:53,092 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:47:53,105 INFO root Response 200 for GET /categories
+2026-01-31 21:47:53,119 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:53] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:47:53,218 INFO root 127.0.0.1 GET /products
+2026-01-31 21:47:53,227 INFO root Response 200 for GET /products
+2026-01-31 21:47:53,229 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:53] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:47:59,900 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:47:59,903 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:47:59,904 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:47:59,905 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:47:59,906 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:59] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:47:59,907 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:47:59] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:00,197 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:00,201 INFO root Response 200 for GET /categories
+2026-01-31 21:48:00,203 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:00] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:00,284 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:00,294 INFO root Response 200 for GET /products
+2026-01-31 21:48:00,302 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:00] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:04,517 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:04,521 INFO root Response 200 for GET /categories
+2026-01-31 21:48:04,523 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:04] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:04,826 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:04,833 INFO root Response 200 for GET /products
+2026-01-31 21:48:04,835 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:04] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:10,370 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:48:10,370 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:48:10,371 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:48:10,373 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:48:10,373 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:10] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:10,375 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:10] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:48:10,619 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:10,629 INFO root Response 200 for GET /products
+2026-01-31 21:48:10,632 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:10] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:10,695 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:10,697 INFO root Response 200 for GET /categories
+2026-01-31 21:48:10,699 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:10] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:12,092 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:12,094 INFO root Response 200 for GET /categories
+2026-01-31 21:48:12,096 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:12] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:12,396 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:12,403 INFO root Response 200 for GET /products
+2026-01-31 21:48:12,404 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:12] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:16,178 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:48:16,181 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:48:16,184 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:48:16,185 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:48:16,186 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:16] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:48:16,187 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:16] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:16,416 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:16,419 INFO root Response 200 for GET /categories
+2026-01-31 21:48:16,420 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:16] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:16,497 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:16,503 INFO root Response 200 for GET /products
+2026-01-31 21:48:16,504 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:16] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:18,940 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:18,943 INFO root Response 200 for GET /categories
+2026-01-31 21:48:18,945 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:18] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:19,248 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:19,256 INFO root Response 200 for GET /products
+2026-01-31 21:48:19,258 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:19] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:31,058 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:48:31,060 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:48:31,061 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:48:31,063 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:48:31,065 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:31] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:48:31,067 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:31] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:31,287 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:31,290 INFO root Response 200 for GET /categories
+2026-01-31 21:48:31,292 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:31] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:31,469 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:31,475 INFO root Response 200 for GET /products
+2026-01-31 21:48:31,477 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:31] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:35,695 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:35,699 INFO root Response 200 for GET /categories
+2026-01-31 21:48:35,701 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:35] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:36,007 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:36,010 INFO root Response 200 for GET /products
+2026-01-31 21:48:36,011 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:36] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:43,920 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:48:43,920 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:48:43,921 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:48:43,922 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:48:43,926 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:43] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:48:43,925 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:43] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:44,185 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:44,188 INFO root Response 200 for GET /categories
+2026-01-31 21:48:44,192 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:44] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:44,263 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:44,270 INFO root Response 200 for GET /products
+2026-01-31 21:48:44,272 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:44] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:50,696 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:48:50,699 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:48:50,702 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:50] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:48:51,003 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:48:51,005 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:48:51,007 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:51] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:51,013 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:51,019 INFO root Response 200 for GET /categories
+2026-01-31 21:48:51,020 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:51] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:51,329 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:51,333 INFO root Response 200 for GET /products
+2026-01-31 21:48:51,334 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:51] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:48:52,878 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:48:52,879 INFO root 127.0.0.1 GET /products
+2026-01-31 21:48:52,882 INFO root Response 200 for GET /categories
+2026-01-31 21:48:52,885 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:52] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:48:52,890 INFO root Response 200 for GET /products
+2026-01-31 21:48:52,892 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:48:52] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:51:51,852 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:51:51,854 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:51:51,857 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:51:51] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:51:51,859 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:51:51,862 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:51:51,866 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:51:51] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:51:51,978 INFO root 127.0.0.1 GET /products
+2026-01-31 21:51:51,983 INFO root Response 200 for GET /products
+2026-01-31 21:51:51,984 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:51:51] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:51:52,182 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:51:52,185 INFO root Response 200 for GET /categories
+2026-01-31 21:51:52,187 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:51:52] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:52:00,986 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:52:00,989 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:52:00,995 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:00] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:52:01,382 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:52:01,391 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:52:01,391 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:52:01,395 INFO root Response 200 for GET /categories
+2026-01-31 21:52:01,396 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:01] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:52:01,398 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:01] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:52:01,731 INFO root 127.0.0.1 GET /products
+2026-01-31 21:52:01,738 INFO root Response 200 for GET /products
+2026-01-31 21:52:01,740 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:01] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:52:08,745 INFO root 127.0.0.1 OPTIONS /categories
+2026-01-31 21:52:08,746 INFO root 127.0.0.1 OPTIONS /products
+2026-01-31 21:52:08,747 INFO root Response 200 for OPTIONS /categories
+2026-01-31 21:52:08,748 INFO root Response 200 for OPTIONS /products
+2026-01-31 21:52:08,750 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:08] "OPTIONS /categories HTTP/1.1" 200 -
+2026-01-31 21:52:08,752 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:08] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:52:09,027 INFO root 127.0.0.1 GET /categories
+2026-01-31 21:52:09,030 INFO root Response 200 for GET /categories
+2026-01-31 21:52:09,032 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:09] "GET /categories HTTP/1.1" 200 -
+2026-01-31 21:52:09,078 INFO root 127.0.0.1 GET /products
+2026-01-31 21:52:09,084 INFO root Response 200 for GET /products
+2026-01-31 21:52:09,092 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:09] "GET /products?sort=name HTTP/1.1" 200 -
+2026-01-31 21:52:12,789 INFO root 127.0.0.1 OPTIONS /cart
+2026-01-31 21:52:12,791 INFO root Response 200 for OPTIONS /cart
+2026-01-31 21:52:12,793 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:12] "OPTIONS /cart HTTP/1.1" 200 -
+2026-01-31 21:52:13,114 INFO root 127.0.0.1 GET /cart
+2026-01-31 21:52:14,765 INFO root Response 401 for GET /cart
+2026-01-31 21:52:14,768 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:14] "[31m[1mGET /cart HTTP/1.1[0m" 401 -
+2026-01-31 21:52:14,775 INFO root 127.0.0.1 OPTIONS /orders
+2026-01-31 21:52:14,778 INFO root Response 200 for OPTIONS /orders
+2026-01-31 21:52:14,785 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:14] "OPTIONS /orders HTTP/1.1" 200 -
+2026-01-31 21:52:15,110 INFO root 127.0.0.1 GET /orders
+2026-01-31 21:52:15,115 INFO root Response 401 for GET /orders
+2026-01-31 21:52:15,119 INFO werkzeug 127.0.0.1 - - [31/Jan/2026 21:52:15] "[31m[1mGET /orders HTTP/1.1[0m" 401 -
+2026-02-01 01:55:35,024 INFO root Starting QuicKart backend
+2026-02-01 01:55:35,209 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-02-01 01:55:35,209 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-02-01 01:55:39,935 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 01:55:39,935 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 01:55:39,936 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 01:55:39,937 INFO root Response 200 for OPTIONS /products
+2026-02-01 01:55:39,940 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 01:55:39,941 INFO root Response 200 for OPTIONS /orders
+2026-02-01 01:55:39,942 INFO root Response 200 for OPTIONS /categories
+2026-02-01 01:55:39,944 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:39] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 01:55:39,945 INFO root Response 200 for OPTIONS /users
+2026-02-01 01:55:39,946 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:39] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 01:55:39,948 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:39] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 01:55:39,950 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:39] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 01:55:40,178 INFO root 127.0.0.1 GET /orders
+2026-02-01 01:55:40,181 INFO root Response 401 for GET /orders
+2026-02-01 01:55:40,182 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:40] "[31m[1mGET /orders HTTP/1.1[0m" 401 -
+2026-02-01 01:55:40,278 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:55:40,279 INFO root 127.0.0.1 GET /products
+2026-02-01 01:55:40,279 INFO root 127.0.0.1 GET /users
+2026-02-01 01:55:40,287 INFO root Response 200 for GET /categories
+2026-02-01 01:55:40,292 INFO root Response 401 for GET /users
+2026-02-01 01:55:40,298 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:40] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:55:40,299 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:40] "[31m[1mGET /users HTTP/1.1[0m" 401 -
+2026-02-01 01:55:40,303 INFO root Response 200 for GET /products
+2026-02-01 01:55:40,305 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:40] "GET /products HTTP/1.1" 200 -
+2026-02-01 01:55:40,615 INFO root 127.0.0.1 GET /users
+2026-02-01 01:55:40,617 INFO root Response 401 for GET /users
+2026-02-01 01:55:40,618 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:40] "[31m[1mGET /users HTTP/1.1[0m" 401 -
+2026-02-01 01:55:53,689 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:55:53,691 INFO root 127.0.0.1 GET /products
+2026-02-01 01:55:53,695 INFO root Response 200 for GET /categories
+2026-02-01 01:55:53,699 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:53] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:55:53,705 INFO root Response 200 for GET /products
+2026-02-01 01:55:53,709 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:55:53] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:56:09,826 INFO root 127.0.0.1 OPTIONS /login
+2026-02-01 01:56:09,829 INFO root Response 200 for OPTIONS /login
+2026-02-01 01:56:09,833 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:09] "OPTIONS /login HTTP/1.1" 200 -
+2026-02-01 01:56:10,094 INFO root 127.0.0.1 POST /login
+2026-02-01 01:56:10,398 INFO root Response 200 for POST /login
+2026-02-01 01:56:10,403 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:10] "POST /login HTTP/1.1" 200 -
+2026-02-01 01:56:10,430 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 01:56:10,438 INFO root Response 200 for OPTIONS /categories
+2026-02-01 01:56:10,440 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:10] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 01:56:10,739 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 01:56:10,742 INFO root Response 200 for OPTIONS /products
+2026-02-01 01:56:10,748 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:10] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:56:10,757 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:56:10,766 INFO root Response 200 for GET /categories
+2026-02-01 01:56:10,770 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:10] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:56:11,064 INFO root 127.0.0.1 GET /products
+2026-02-01 01:56:11,071 INFO root Response 200 for GET /products
+2026-02-01 01:56:11,072 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:11] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:56:15,128 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 01:56:15,129 INFO root Response 200 for OPTIONS /cart
+2026-02-01 01:56:15,133 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:15] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 01:56:15,399 INFO root 127.0.0.1 GET /cart
+2026-02-01 01:56:15,416 INFO root Response 200 for GET /cart
+2026-02-01 01:56:15,419 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:15] "GET /cart HTTP/1.1" 200 -
+2026-02-01 01:56:16,228 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 01:56:16,229 INFO root Response 200 for OPTIONS /orders
+2026-02-01 01:56:16,232 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:16] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 01:56:16,540 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 01:56:16,544 INFO root 127.0.0.1 GET /orders
+2026-02-01 01:56:16,545 INFO root Response 200 for OPTIONS /products
+2026-02-01 01:56:16,555 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:16] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 01:56:16,557 INFO root Response 200 for GET /orders
+2026-02-01 01:56:16,565 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:16] "GET /orders HTTP/1.1" 200 -
+2026-02-01 01:56:16,871 INFO root 127.0.0.1 GET /products
+2026-02-01 01:56:16,876 INFO root Response 200 for GET /products
+2026-02-01 01:56:16,878 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:16] "GET /products HTTP/1.1" 200 -
+2026-02-01 01:56:17,998 INFO root 127.0.0.1 GET /orders
+2026-02-01 01:56:17,998 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 01:56:17,998 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 01:56:17,998 INFO root 127.0.0.1 GET /products
+2026-02-01 01:56:18,001 INFO root Response 200 for GET /orders
+2026-02-01 01:56:18,001 INFO root Response 200 for OPTIONS /users
+2026-02-01 01:56:18,002 INFO root Response 200 for OPTIONS /categories
+2026-02-01 01:56:18,005 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:18] "GET /orders HTTP/1.1" 200 -
+2026-02-01 01:56:18,009 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:18] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 01:56:18,010 INFO root Response 200 for GET /products
+2026-02-01 01:56:18,011 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:18] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 01:56:18,014 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:18] "GET /products HTTP/1.1" 200 -
+2026-02-01 01:56:18,244 INFO root 127.0.0.1 GET /users
+2026-02-01 01:56:18,249 INFO root Response 200 for GET /users
+2026-02-01 01:56:18,250 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:18] "GET /users HTTP/1.1" 200 -
+2026-02-01 01:56:18,321 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:56:18,323 INFO root Response 200 for GET /categories
+2026-02-01 01:56:18,325 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:18] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:56:29,210 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:56:29,212 INFO root 127.0.0.1 GET /products
+2026-02-01 01:56:29,214 INFO root Response 200 for GET /categories
+2026-02-01 01:56:29,218 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:29] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:56:29,220 INFO root Response 200 for GET /products
+2026-02-01 01:56:29,222 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:56:29] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:58:19,522 INFO root 127.0.0.1 GET /products
+2026-02-01 01:58:19,524 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:58:19,536 INFO root Response 200 for GET /categories
+2026-02-01 01:58:19,539 INFO root Response 200 for GET /products
+2026-02-01 01:58:19,541 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:58:19] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:58:19,545 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:58:19] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:58:57,628 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:58:57,630 INFO root 127.0.0.1 GET /products
+2026-02-01 01:58:57,632 INFO root Response 200 for GET /categories
+2026-02-01 01:58:57,634 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:58:57] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:58:57,638 INFO root Response 200 for GET /products
+2026-02-01 01:58:57,643 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:58:57] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:59:15,657 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:59:15,659 INFO root 127.0.0.1 GET /products
+2026-02-01 01:59:15,662 INFO root Response 200 for GET /categories
+2026-02-01 01:59:15,671 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:15] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:59:15,675 INFO root Response 200 for GET /products
+2026-02-01 01:59:15,677 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:15] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:59:18,866 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:59:18,869 INFO root Response 200 for GET /categories
+2026-02-01 01:59:18,872 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:18] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:59:19,183 INFO root 127.0.0.1 GET /products
+2026-02-01 01:59:19,191 INFO root Response 200 for GET /products
+2026-02-01 01:59:19,193 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:19] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:59:30,463 INFO root 127.0.0.1 GET /products
+2026-02-01 01:59:30,463 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:59:30,468 INFO root Response 200 for GET /categories
+2026-02-01 01:59:30,470 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:30] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:59:30,471 INFO root Response 200 for GET /products
+2026-02-01 01:59:30,474 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:30] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:59:46,689 INFO root 127.0.0.1 OPTIONS /login
+2026-02-01 01:59:46,690 INFO root Response 200 for OPTIONS /login
+2026-02-01 01:59:46,722 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:46] "OPTIONS /login HTTP/1.1" 200 -
+2026-02-01 01:59:46,953 INFO root 127.0.0.1 POST /login
+2026-02-01 01:59:47,229 INFO root Response 200 for POST /login
+2026-02-01 01:59:47,229 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:47] "POST /login HTTP/1.1" 200 -
+2026-02-01 01:59:47,259 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 01:59:47,260 INFO root Response 200 for OPTIONS /categories
+2026-02-01 01:59:47,261 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:47] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 01:59:47,575 INFO root 127.0.0.1 GET /categories
+2026-02-01 01:59:47,576 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 01:59:47,580 INFO root Response 200 for GET /categories
+2026-02-01 01:59:47,581 INFO root Response 200 for OPTIONS /products
+2026-02-01 01:59:47,583 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:47] "GET /categories HTTP/1.1" 200 -
+2026-02-01 01:59:47,585 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:47] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:59:47,897 INFO root 127.0.0.1 GET /products
+2026-02-01 01:59:47,903 INFO root Response 200 for GET /products
+2026-02-01 01:59:47,904 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:47] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 01:59:49,610 INFO root 127.0.0.1 OPTIONS /cart/items
+2026-02-01 01:59:49,612 INFO root Response 200 for OPTIONS /cart/items
+2026-02-01 01:59:49,614 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:49] "OPTIONS /cart/items HTTP/1.1" 200 -
+2026-02-01 01:59:49,934 INFO root 127.0.0.1 POST /cart/items
+2026-02-01 01:59:51,533 INFO root 127.0.0.1 POST /cart/items
+2026-02-01 01:59:51,534 INFO root 127.0.0.1 POST /cart/items
+2026-02-01 01:59:51,594 INFO root Response 201 for POST /cart/items
+2026-02-01 01:59:51,595 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "[35m[1mPOST /cart/items HTTP/1.1[0m" 201 -
+2026-02-01 01:59:51,610 INFO root Response 200 for POST /cart/items
+2026-02-01 01:59:51,611 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "POST /cart/items HTTP/1.1" 200 -
+2026-02-01 01:59:51,617 INFO root Response 200 for POST /cart/items
+2026-02-01 01:59:51,618 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "POST /cart/items HTTP/1.1" 200 -
+2026-02-01 01:59:51,649 INFO root 127.0.0.1 POST /cart/items
+2026-02-01 01:59:51,668 INFO root Response 200 for POST /cart/items
+2026-02-01 01:59:51,669 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "POST /cart/items HTTP/1.1" 200 -
+2026-02-01 01:59:51,918 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 01:59:51,921 INFO root Response 200 for OPTIONS /cart
+2026-02-01 01:59:51,925 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 01:59:51,946 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 01:59:51,947 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 01:59:51,949 INFO root Response 200 for OPTIONS /cart
+2026-02-01 01:59:51,953 INFO root Response 200 for OPTIONS /cart
+2026-02-01 01:59:51,956 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 01:59:51,960 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:51] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 01:59:51,997 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 01:59:52,000 INFO root Response 200 for OPTIONS /cart
+2026-02-01 01:59:52,004 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:52] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 01:59:52,245 INFO root 127.0.0.1 GET /cart
+2026-02-01 01:59:52,251 INFO root Response 200 for GET /cart
+2026-02-01 01:59:52,254 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:52] "GET /cart HTTP/1.1" 200 -
+2026-02-01 01:59:52,574 INFO root 127.0.0.1 GET /cart
+2026-02-01 01:59:52,587 INFO root Response 200 for GET /cart
+2026-02-01 01:59:52,591 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:52] "GET /cart HTTP/1.1" 200 -
+2026-02-01 01:59:52,838 INFO root 127.0.0.1 GET /cart
+2026-02-01 01:59:52,845 INFO root Response 200 for GET /cart
+2026-02-01 01:59:52,846 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:52] "GET /cart HTTP/1.1" 200 -
+2026-02-01 01:59:52,905 INFO root 127.0.0.1 GET /cart
+2026-02-01 01:59:52,917 INFO root Response 200 for GET /cart
+2026-02-01 01:59:52,920 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:52] "GET /cart HTTP/1.1" 200 -
+2026-02-01 01:59:57,118 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 01:59:57,120 INFO root Response 200 for OPTIONS /cart
+2026-02-01 01:59:57,126 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:57] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 01:59:57,449 INFO root 127.0.0.1 GET /cart
+2026-02-01 01:59:57,460 INFO root Response 200 for GET /cart
+2026-02-01 01:59:57,463 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 01:59:57] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:00:08,024 INFO root 127.0.0.1 OPTIONS /cart/checkout
+2026-02-01 02:00:08,026 INFO root Response 200 for OPTIONS /cart/checkout
+2026-02-01 02:00:08,031 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:08] "OPTIONS /cart/checkout HTTP/1.1" 200 -
+2026-02-01 02:00:08,289 INFO root 127.0.0.1 POST /cart/checkout
+2026-02-01 02:00:08,318 INFO root Response 200 for POST /cart/checkout
+2026-02-01 02:00:08,319 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:08] "POST /cart/checkout HTTP/1.1" 200 -
+2026-02-01 02:00:12,308 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:00:12,309 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:00:12,310 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:00:12,311 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:00:12,312 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:12] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:00:12,313 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:12] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:00:12,549 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:00:12,551 INFO root Response 200 for GET /categories
+2026-02-01 02:00:12,552 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:12] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:00:12,625 INFO root 127.0.0.1 GET /products
+2026-02-01 02:00:12,625 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 02:00:12,630 INFO root Response 200 for OPTIONS /cart
+2026-02-01 02:00:12,631 INFO root Response 200 for GET /products
+2026-02-01 02:00:12,632 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:12] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 02:00:12,633 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:12] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:00:12,699 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:00:12,702 INFO root Response 200 for GET /cart
+2026-02-01 02:00:12,704 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:12] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:00:13,277 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:00:13,278 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:00:13,281 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:13] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:00:13,588 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:00:13,589 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:00:13,591 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:13] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:00:13,594 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:00:13,599 INFO root Response 200 for GET /orders
+2026-02-01 02:00:13,600 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:13] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:00:13,903 INFO root 127.0.0.1 GET /products
+2026-02-01 02:00:13,908 INFO root Response 200 for GET /products
+2026-02-01 02:00:13,910 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:13] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:00:17,902 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:00:17,902 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:00:17,903 INFO root 127.0.0.1 GET /products
+2026-02-01 02:00:17,903 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:00:17,904 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:00:17,905 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:00:17,912 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:17] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:00:17,912 INFO root Response 200 for GET /orders
+2026-02-01 02:00:17,914 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:17] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:00:17,915 INFO root Response 200 for GET /products
+2026-02-01 02:00:17,917 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:17] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:00:17,919 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:17] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:00:18,159 INFO root 127.0.0.1 GET /users
+2026-02-01 02:00:18,162 INFO root Response 200 for GET /users
+2026-02-01 02:00:18,163 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:18] "GET /users HTTP/1.1" 200 -
+2026-02-01 02:00:18,223 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:00:18,226 INFO root Response 200 for GET /categories
+2026-02-01 02:00:18,228 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:00:18] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:02:27,659 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:02:27,660 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:02:27,660 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:02:27,662 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:02:27,662 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:02:27,664 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:02:27,665 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:02:27,667 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:27] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:02:27,667 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:27] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:02:27,668 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:02:27,669 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:27] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:02:27,674 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:27] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:02:28,046 INFO root 127.0.0.1 GET /products
+2026-02-01 02:02:28,047 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:02:28,056 INFO root Response 200 for GET /products
+2026-02-01 02:02:28,060 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:28] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:02:28,062 INFO root Response 200 for GET /orders
+2026-02-01 02:02:28,064 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:28] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:02:28,122 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:02:28,124 INFO root 127.0.0.1 GET /users
+2026-02-01 02:02:28,127 INFO root Response 200 for GET /categories
+2026-02-01 02:02:28,131 INFO root Response 200 for GET /users
+2026-02-01 02:02:28,134 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:28] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:02:28,135 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:28] "GET /users HTTP/1.1" 200 -
+2026-02-01 02:02:44,166 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:02:44,166 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:02:44,167 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:02:44,168 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:02:44,172 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:02:44,172 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:02:44,172 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:02:44,173 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:02:44,174 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:02:44,174 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:02:44,176 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:02:44,178 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:02:44,463 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:02:44,467 INFO root Response 200 for GET /categories
+2026-02-01 02:02:44,468 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:02:44,500 INFO root 127.0.0.1 GET /users
+2026-02-01 02:02:44,500 INFO root 127.0.0.1 GET /products
+2026-02-01 02:02:44,501 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:02:44,508 INFO root Response 200 for GET /users
+2026-02-01 02:02:44,523 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "GET /users HTTP/1.1" 200 -
+2026-02-01 02:02:44,524 INFO root Response 200 for GET /orders
+2026-02-01 02:02:44,525 INFO root Response 200 for GET /products
+2026-02-01 02:02:44,534 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:02:44,535 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:02:44] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:03:45,974 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:03:45,977 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:03:45,980 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:45] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:03:46,016 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:03:46,018 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:03:46,019 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:03:46,031 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:03:46,031 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:03:46,032 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:03:46,033 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:03:46,036 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:03:46,038 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:03:46,152 INFO root 127.0.0.1 GET /users
+2026-02-01 02:03:46,155 INFO root Response 200 for GET /users
+2026-02-01 02:03:46,156 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "GET /users HTTP/1.1" 200 -
+2026-02-01 02:03:46,307 INFO root 127.0.0.1 GET /products
+2026-02-01 02:03:46,317 INFO root Response 200 for GET /products
+2026-02-01 02:03:46,318 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:03:46,336 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:03:46,342 INFO root Response 200 for GET /orders
+2026-02-01 02:03:46,345 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:03:46,382 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:03:46,385 INFO root Response 200 for GET /categories
+2026-02-01 02:03:46,386 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:46] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:03:52,981 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:03:52,983 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:03:52,986 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:52] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:03:53,282 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:03:53,286 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:03:53,287 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:03:53,288 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:03:53,289 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:03:53,290 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:03:53,302 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:03:53,303 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:03:53,304 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:03:53,307 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:03:53,308 INFO root Response 200 for GET /orders
+2026-02-01 02:03:53,310 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:03:53,621 INFO root 127.0.0.1 GET /products
+2026-02-01 02:03:53,621 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:03:53,621 INFO root 127.0.0.1 GET /users
+2026-02-01 02:03:53,631 INFO root Response 200 for GET /categories
+2026-02-01 02:03:53,632 INFO root Response 200 for GET /products
+2026-02-01 02:03:53,636 INFO root Response 200 for GET /users
+2026-02-01 02:03:53,658 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:03:53,660 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:03:53,672 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:03:53] "GET /users HTTP/1.1" 200 -
+2026-02-01 02:04:07,546 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:04:07,546 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:04:07,547 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:04:07,549 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:04:07,550 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:07] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:04:07,551 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:07] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:04:07,797 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:04:07,802 INFO root Response 200 for GET /categories
+2026-02-01 02:04:07,804 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:07] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:04:07,872 INFO root 127.0.0.1 GET /products
+2026-02-01 02:04:07,886 INFO root Response 200 for GET /products
+2026-02-01 02:04:07,889 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:07] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:04:53,645 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 02:04:53,646 INFO root Response 200 for OPTIONS /cart
+2026-02-01 02:04:53,647 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:53] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 02:04:53,899 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:04:53,906 INFO root Response 200 for GET /cart
+2026-02-01 02:04:53,910 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:53] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:04:55,215 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:04:55,217 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:04:55,219 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:55] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:04:55,531 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:04:55,531 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:04:55,532 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:04:55,538 INFO root Response 200 for GET /categories
+2026-02-01 02:04:55,539 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:55] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:04:55,540 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:55] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:04:55,855 INFO root 127.0.0.1 GET /products
+2026-02-01 02:04:55,860 INFO root Response 200 for GET /products
+2026-02-01 02:04:55,862 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:55] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:04:56,498 INFO root 127.0.0.1 OPTIONS /cart/items
+2026-02-01 02:04:56,502 INFO root Response 200 for OPTIONS /cart/items
+2026-02-01 02:04:56,507 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:56] "OPTIONS /cart/items HTTP/1.1" 200 -
+2026-02-01 02:04:56,764 INFO root 127.0.0.1 POST /cart/items
+2026-02-01 02:04:56,815 INFO root Response 201 for POST /cart/items
+2026-02-01 02:04:56,819 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:56] "[35m[1mPOST /cart/items HTTP/1.1[0m" 201 -
+2026-02-01 02:04:56,830 INFO root 127.0.0.1 POST /cart/items
+2026-02-01 02:04:56,873 INFO root Response 201 for POST /cart/items
+2026-02-01 02:04:56,877 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:56] "[35m[1mPOST /cart/items HTTP/1.1[0m" 201 -
+2026-02-01 02:04:56,918 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:04:56,932 INFO root Response 200 for GET /cart
+2026-02-01 02:04:56,935 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:56] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:04:57,150 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:04:57,161 INFO root Response 200 for GET /cart
+2026-02-01 02:04:57,163 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:57] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:04:57,502 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:04:57,510 INFO root Response 200 for GET /cart
+2026-02-01 02:04:57,513 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:04:57] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:05:01,056 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:05:01,057 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:05:01,057 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:05:01,059 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:05:01,060 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:01] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:05:01,061 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:01] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:05:01,325 INFO root 127.0.0.1 GET /products
+2026-02-01 02:05:01,341 INFO root Response 200 for GET /products
+2026-02-01 02:05:01,346 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:01] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:05:01,383 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:05:01,398 INFO root Response 200 for GET /orders
+2026-02-01 02:05:01,402 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:01] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:05:01,505 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 02:05:01,507 INFO root Response 200 for OPTIONS /cart
+2026-02-01 02:05:01,509 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:01] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 02:05:01,834 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:05:01,846 INFO root Response 200 for GET /cart
+2026-02-01 02:05:01,849 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:01] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:05:02,944 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:05:02,952 INFO root Response 200 for GET /orders
+2026-02-01 02:05:02,955 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:02] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:05:03,259 INFO root 127.0.0.1 GET /products
+2026-02-01 02:05:03,266 INFO root Response 200 for GET /products
+2026-02-01 02:05:03,269 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:03] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:05:05,493 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:05:05,496 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:05:05,498 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:05:05,500 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:05:05,503 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:05] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:05:05,506 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:05] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:05:05,760 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:05:05,768 INFO root Response 200 for GET /categories
+2026-02-01 02:05:05,772 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:05] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:05:05,831 INFO root 127.0.0.1 GET /products
+2026-02-01 02:05:05,841 INFO root Response 200 for GET /products
+2026-02-01 02:05:05,843 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:05] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:05:08,508 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:05:08,511 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:05:08,514 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:08] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:05:08,824 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:05:08,827 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:05:08,827 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:05:08,827 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:05:08,828 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:05:08,830 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:05:08,836 INFO root Response 200 for GET /categories
+2026-02-01 02:05:08,839 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:08] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:05:08,840 INFO root Response 200 for GET /orders
+2026-02-01 02:05:08,841 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:08] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:05:08,842 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:08] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:05:08,844 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:08] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:05:09,170 INFO root 127.0.0.1 GET /users
+2026-02-01 02:05:09,171 INFO root 127.0.0.1 GET /products
+2026-02-01 02:05:09,193 INFO root Response 200 for GET /products
+2026-02-01 02:05:09,198 INFO root Response 200 for GET /users
+2026-02-01 02:05:09,202 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:09] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:05:09,207 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:09] "GET /users HTTP/1.1" 200 -
+2026-02-01 02:05:14,497 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:05:14,498 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:05:14,501 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:05:14,504 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:05:14,507 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:14] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:05:14,509 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:14] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:05:14,749 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:05:14,761 INFO root Response 200 for GET /orders
+2026-02-01 02:05:14,765 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:14] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:05:14,837 INFO root 127.0.0.1 GET /products
+2026-02-01 02:05:14,846 INFO root Response 200 for GET /products
+2026-02-01 02:05:14,848 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:14] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:05:15,080 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 02:05:15,082 INFO root Response 200 for OPTIONS /cart
+2026-02-01 02:05:15,086 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:15] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 02:05:15,412 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:05:15,426 INFO root Response 200 for GET /cart
+2026-02-01 02:05:15,428 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:15] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:05:15,659 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:05:15,660 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:05:15,662 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:15] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:05:15,776 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:05:15,777 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:05:15,779 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:05:15,786 INFO root Response 200 for GET /categories
+2026-02-01 02:05:15,788 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:15] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:05:15,790 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:15] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:05:15,975 INFO root 127.0.0.1 GET /products
+2026-02-01 02:05:15,989 INFO root Response 200 for GET /products
+2026-02-01 02:05:15,992 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:05:15] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:10:25,649 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:10:25,650 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:10:25,651 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:10:25,652 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:10:25,653 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:25] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:10:25,654 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:25] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:10:25,973 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:10:25,980 INFO root 127.0.0.1 GET /products
+2026-02-01 02:10:25,985 INFO root Response 200 for GET /categories
+2026-02-01 02:10:25,993 INFO root Response 200 for GET /products
+2026-02-01 02:10:25,994 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:25] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:10:25,995 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:25] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:10:34,437 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:10:34,439 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:10:34,442 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:34] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:10:34,754 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:10:34,754 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:10:34,757 INFO root Response 200 for GET /categories
+2026-02-01 02:10:34,758 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:10:34,760 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:34] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:10:34,761 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:34] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:10:35,173 INFO root 127.0.0.1 GET /products
+2026-02-01 02:10:35,187 INFO root Response 200 for GET /products
+2026-02-01 02:10:35,195 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:10:35] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:11:08,283 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:11:08,284 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:11:08,286 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:11:08,287 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:11:08,289 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:08] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:11:08,290 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:08] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:11:08,530 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:11:08,533 INFO root Response 200 for GET /categories
+2026-02-01 02:11:08,534 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:08] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:11:08,712 INFO root 127.0.0.1 GET /products
+2026-02-01 02:11:08,734 INFO root Response 200 for GET /products
+2026-02-01 02:11:08,736 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:08] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:11:13,233 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:11:13,237 INFO root Response 200 for GET /categories
+2026-02-01 02:11:13,243 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:13] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:11:13,551 INFO flask-limiter ratelimit 50 per 1 hour (127.0.0.1) exceeded at endpoint: products.list_products
+2026-02-01 02:11:13,555 INFO root Response 429 for GET /products
+2026-02-01 02:11:13,557 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:13] "[31m[1mGET /products?sort=name HTTP/1.1[0m" 429 -
+2026-02-01 02:11:19,348 INFO flask-limiter ratelimit 50 per 1 hour (127.0.0.1) exceeded at endpoint: products.list_products
+2026-02-01 02:11:19,348 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:11:19,350 INFO root Response 429 for OPTIONS /products
+2026-02-01 02:11:19,352 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:11:19,353 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:19] "[31m[1mOPTIONS /products?sort=name HTTP/1.1[0m" 429 -
+2026-02-01 02:11:19,354 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:19] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:11:19,611 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:11:19,614 INFO root Response 200 for GET /categories
+2026-02-01 02:11:19,615 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:19] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:11:32,913 INFO root 127.0.0.1 OPTIONS /login
+2026-02-01 02:11:32,915 INFO root Response 200 for OPTIONS /login
+2026-02-01 02:11:32,919 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:32] "OPTIONS /login HTTP/1.1" 200 -
+2026-02-01 02:11:33,181 INFO root 127.0.0.1 POST /login
+2026-02-01 02:11:33,801 INFO root Response 200 for POST /login
+2026-02-01 02:11:33,803 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:33] "POST /login HTTP/1.1" 200 -
+2026-02-01 02:11:33,821 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:11:33,822 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:11:33,823 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:33] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:11:34,186 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:11:34,190 INFO flask-limiter ratelimit 50 per 1 hour (127.0.0.1) exceeded at endpoint: products.list_products
+2026-02-01 02:11:34,195 INFO root Response 429 for OPTIONS /products
+2026-02-01 02:11:34,193 INFO root Response 200 for GET /categories
+2026-02-01 02:11:34,197 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:34] "[31m[1mOPTIONS /products?sort=name HTTP/1.1[0m" 429 -
+2026-02-01 02:11:34,200 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:34] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:11:49,412 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:11:49,416 INFO flask-limiter ratelimit 50 per 1 hour (127.0.0.1) exceeded at endpoint: products.list_products
+2026-02-01 02:11:49,417 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:11:49,419 INFO root Response 429 for OPTIONS /products
+2026-02-01 02:11:49,421 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:49] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:11:49,422 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:49] "[31m[1mOPTIONS /products?sort=name HTTP/1.1[0m" 429 -
+2026-02-01 02:11:49,665 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:11:49,668 INFO root Response 200 for GET /categories
+2026-02-01 02:11:49,670 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:11:49] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:11:59,907 INFO root Starting QuicKart backend
+2026-02-01 02:11:59,986 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.8:5000
+2026-02-01 02:11:59,986 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-02-01 02:12:03,591 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:12:03,591 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:12:03,592 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:12:03,594 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:12:03,596 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:03] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:12:03,598 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:03] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:12:03,839 INFO root 127.0.0.1 GET /products
+2026-02-01 02:12:03,856 INFO root Response 200 for GET /products
+2026-02-01 02:12:03,870 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:03] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:12:03,917 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:12:03,920 INFO root Response 200 for GET /categories
+2026-02-01 02:12:03,922 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:03] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:12:04,651 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:12:04,654 INFO root Response 200 for GET /categories
+2026-02-01 02:12:04,656 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:04] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:12:04,962 INFO root 127.0.0.1 GET /products
+2026-02-01 02:12:04,971 INFO root Response 200 for GET /products
+2026-02-01 02:12:04,972 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:04] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:12:30,375 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:12:30,376 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:12:30,377 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:12:30,379 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:12:30,381 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:30] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:12:30,383 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:30] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:12:30,833 INFO root 127.0.0.1 GET /products
+2026-02-01 02:12:30,835 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:12:30,843 INFO root Response 200 for GET /products
+2026-02-01 02:12:30,848 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:30] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:12:30,850 INFO root Response 200 for GET /categories
+2026-02-01 02:12:30,852 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:30] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:12:32,006 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:12:32,009 INFO root Response 200 for GET /categories
+2026-02-01 02:12:32,012 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:32] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:12:32,307 INFO root 127.0.0.1 GET /products
+2026-02-01 02:12:32,317 INFO root Response 200 for GET /products
+2026-02-01 02:12:32,319 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:12:32] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:14:24,625 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:14:24,626 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:14:24,627 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:14:24,628 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:14:24,630 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:24] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:14:24,631 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:24] "OPTIONS /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:14:24,969 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:14:24,972 INFO root 127.0.0.1 GET /products
+2026-02-01 02:14:24,985 INFO root Response 200 for GET /categories
+2026-02-01 02:14:24,991 INFO root Response 200 for GET /products
+2026-02-01 02:14:24,993 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:24] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:14:24,995 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:24] "GET /products?sort=name HTTP/1.1" 200 -
+2026-02-01 02:14:26,896 INFO root 127.0.0.1 OPTIONS /cart
+2026-02-01 02:14:26,898 INFO root Response 200 for OPTIONS /cart
+2026-02-01 02:14:26,901 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:26] "OPTIONS /cart HTTP/1.1" 200 -
+2026-02-01 02:14:27,148 INFO root 127.0.0.1 GET /cart
+2026-02-01 02:14:27,162 INFO root Response 200 for GET /cart
+2026-02-01 02:14:27,163 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:27] "GET /cart HTTP/1.1" 200 -
+2026-02-01 02:14:30,641 INFO root 127.0.0.1 OPTIONS /orders
+2026-02-01 02:14:30,647 INFO root Response 200 for OPTIONS /orders
+2026-02-01 02:14:30,656 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:30] "OPTIONS /orders HTTP/1.1" 200 -
+2026-02-01 02:14:30,955 INFO root 127.0.0.1 OPTIONS /products
+2026-02-01 02:14:30,956 INFO root Response 200 for OPTIONS /products
+2026-02-01 02:14:30,962 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:30] "OPTIONS /products HTTP/1.1" 200 -
+2026-02-01 02:14:30,967 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:14:30,979 INFO root Response 200 for GET /orders
+2026-02-01 02:14:30,981 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:30] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:14:31,278 INFO root 127.0.0.1 GET /products
+2026-02-01 02:14:31,299 INFO root Response 200 for GET /products
+2026-02-01 02:14:31,303 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:31] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:14:32,969 INFO root 127.0.0.1 OPTIONS /categories
+2026-02-01 02:14:32,972 INFO root 127.0.0.1 GET /orders
+2026-02-01 02:14:32,974 INFO root Response 200 for OPTIONS /categories
+2026-02-01 02:14:32,974 INFO root 127.0.0.1 OPTIONS /users
+2026-02-01 02:14:32,975 INFO root 127.0.0.1 GET /products
+2026-02-01 02:14:32,980 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:32] "OPTIONS /categories HTTP/1.1" 200 -
+2026-02-01 02:14:32,982 INFO root Response 200 for GET /orders
+2026-02-01 02:14:32,982 INFO root Response 200 for OPTIONS /users
+2026-02-01 02:14:32,988 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:32] "GET /orders HTTP/1.1" 200 -
+2026-02-01 02:14:32,992 INFO root Response 200 for GET /products
+2026-02-01 02:14:32,993 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:32] "OPTIONS /users HTTP/1.1" 200 -
+2026-02-01 02:14:32,997 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:32] "GET /products HTTP/1.1" 200 -
+2026-02-01 02:14:33,227 INFO root 127.0.0.1 GET /categories
+2026-02-01 02:14:33,233 INFO root Response 200 for GET /categories
+2026-02-01 02:14:33,237 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:33] "GET /categories HTTP/1.1" 200 -
+2026-02-01 02:14:33,295 INFO root 127.0.0.1 GET /users
+2026-02-01 02:14:33,304 INFO root Response 200 for GET /users
+2026-02-01 02:14:33,308 INFO werkzeug 127.0.0.1 - - [01/Feb/2026 02:14:33] "GET /users HTTP/1.1" 200 -
+2026-02-01 00:18:12,281 INFO root Starting QuicKart backend
+2026-02-01 00:18:12,644 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.0.2:5000
+2026-02-01 00:18:12,647 INFO werkzeug [33mPress CTRL+C to quit[0m
+2026-02-01 00:21:11,500 INFO root Starting QuicKart backend
+2026-02-01 00:21:11,671 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.21.0.2:5000
+2026-02-01 00:21:11,673 INFO werkzeug [33mPress CTRL+C to quit[0m
