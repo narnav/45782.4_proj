@@ -1,0 +1,25 @@
+version: "3.9"
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - SECRET_KEY=super-secret-key
+      - JWT_SECRET_KEY=jwt-super-secret
+      - CORS_ORIGINS=*
+    volumes:
+      - ./backend:/app
+      - ./backend/logs:/app/logs
+    depends_on: []
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000
+      - VITE_API_URL=http://localhost:5000
+    volumes:
+      - ./frontend:/usr/src/app
+    depends_on:
+      - backend

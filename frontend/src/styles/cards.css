@@ -1,0 +1,78 @@
+/* Responsive card grid that wraps based on screen width */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--gap);
+}
+ 
+.card {
+  background: #fff;
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+ 
+.card:hover {
+  border-color: var(--border);
+}
+ 
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+ 
+.card-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin: 0;
+}
+ 
+.card-subtitle {
+  font-size: 13px;
+  color: var(--muted-text);
+}
+ 
+.card-body {
+  font-size: 14px;
+}
+ 
+.card-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+ 
+/* Product image placeholder (if you want a fixed area) */
+.card-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #fafafa;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  color: var(--muted-text);
+  font-size: 13px;
+}
+ 
+/* Lists (e.g., orders/items) */
+.item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+ 
+.item-row:last-child {
+  border-bottom: none;
+}
